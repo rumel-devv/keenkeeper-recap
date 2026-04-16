@@ -1,10 +1,10 @@
-'use client'
-import { motion } from "motion/react";
+import Banner from "@/components/Homepage/Banner";
+
 
 export default function Home() {
   return (
-    <>
-    <h2>Project Will Add here</h2>
-    </>
+    <div className="w-full md:w-9/12 mx-auto">
+     <Banner/>
+    </div>
   );
 }
