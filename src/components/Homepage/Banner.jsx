@@ -20,28 +20,28 @@ const Banner = () => {
             <div className='grid grid-cols-2 md:grid-cols-4 gap-6'>
 
                 <GlowingCard>
-                    <div className='text-center bg-[#f1ebeb74] py-8 rounded-lg'>
+                    <div className='text-center bg-green-700 py-8 rounded-lg'>
                         <h3 className='text-3xl font-semibold'>10</h3>
                         <p>Total friends</p>
                     </div>
                 </GlowingCard>
 
                 <GlowingCard>
-                    <div className='text-center bg-[#f1ebeb74] py-8 rounded-lg'>
+                    <div className='text-center bg-green-700 py-8 rounded-lg'>
                         <h3 className='text-3xl font-semibold'>3</h3>
                         <p>On track</p>
                     </div>
                 </GlowingCard>
 
                 <GlowingCard>
-                    <div className='text-center bg-[#f1ebeb74] py-8 rounded-lg'>
+                    <div className='text-center bg-green-700 py-8 rounded-lg'>
                         <h3 className='text-3xl font-semibold'>6</h3>
                         <p>Need Attention</p>
                     </div>
                 </GlowingCard>
 
                 <GlowingCard>
-                    <div className='text-center bg-[#f1ebeb74] py-8 rounded-lg'>
+                    <div className='text-center bg-green-700 py-8 rounded-lg'>
                         <h3 className='text-3xl font-semibold'>12</h3>
                         <p>Interactions This Month</p>
                     </div>
